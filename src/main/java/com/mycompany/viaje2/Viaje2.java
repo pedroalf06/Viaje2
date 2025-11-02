@@ -22,6 +22,7 @@ public class Viaje2 {
         do {
         System.out.println();
         System.out.println();
+        System.out.println("########### MENU ##################");
         System.out.println("Ingrese la opcion que desea:");
         System.out.print("1 - Viaje terrestre: ");
         System.out.print("2 - Viaje aereo: ");
